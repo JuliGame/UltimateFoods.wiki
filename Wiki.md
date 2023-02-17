@@ -18,16 +18,16 @@ It currently has more than 230 different types of food and consumables.
 # **Resourcepack**
 You can download the Resourcepack via the Link in the **config.json** File within the plugin settings.
 
+# **Editing the resource pack**
+_In case of adding new textures for food within the plugin, you must download the Resourcepack that the plugin provides by default. (This can be found in the plugin configuration file)._
+_Then we must download it and add our new Textures as CustomModelData._
+_Once the textures are added, you can implement them as follows:_
+
 # **Create new meals and categories**
 To do this, we must first go to the Plugin configuration, then we will go to the folder named **"Categories".**
 We'll create a folder named what we want our category to be called. **(In this case the plugin already comes with several categories created such as: General, sweets, desserts, etc).**
 
 Within the folder of our category, all the meals that we implement here will be added within that category automatically.
-
-# **Editing the resource pack**
-_In case of adding new textures for food within the plugin, you must download the Resourcepack that the plugin provides by default. (This can be found in the plugin configuration file)._
-_Then we must download it and add our new Textures as CustomModelData._
-_Once the textures are added, you can implement them as follows:_
 
 #**How to add a new food to our category:**
 _We must go to the folder of our category, then we must create a file with a_ **.json extension**
