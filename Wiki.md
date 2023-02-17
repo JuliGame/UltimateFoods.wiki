@@ -18,11 +18,40 @@ It currently has more than 230 different types of food and consumables.
 # **Resourcepack**
 You can download the Resourcepack via the Link in the **config.json** File within the plugin settings.
 
-# **Categories**
-You can create food categories, you just have to create a categories folder inside the plugin folder (as you will find the default ones for sweets, general etc).
-Once this folder is created, you must enter it inside the Food images and with the .png extension
+# **Create new meals and categories**
+To do this, we must first go to the Plugin configuration, then we will go to the folder named **"Categories".**
+We'll create a folder named what we want our category to be called. **(In this case the plugin already comes with several categories created such as: General, sweets, desserts, etc).**
 
-And finally you need to configure your resourcepack and food in the plugin's food.json file with the corresponding CustomModelData.
+Within the folder of our category, all the meals that we implement here will be added within that category automatically.
+
+# **Editing the resource pack**
+_In case of adding new textures for food within the plugin, you must download the Resourcepack that the plugin provides by default. (This can be found in the plugin configuration file)._
+_Then we must download it and add our new Textures as CustomModelData._
+_Once the textures are added, you can implement them as follows:_
+
+#**How to add a new food to our category:**
+_We must go to the folder of our category, then we must create a file with a_ **.json extension**
+_And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
+
+**{**
+  **"uniqueID": "FoodID",**
+  **"displayName": "&cFoodDisplayName",**
+  **"description": [&3Lore description],**
+  **"instantEat": false,**
+  **"foodMaterial": "APPLE",**
+  **"customModelData": 30203,**
+  **"saturation": 12.197214972303145,**
+  **"hunger": 9.81,**
+  **"health": 0,**
+  **"commands": []**
+**}**
+
+_In this configuration file we will place the ID with which we will later obtain the Item, also the name that it will have in the game (Displayname in case it contains spaces must be separated by "_"), we can also specify the Lore of this food_
+_If InstantEat is set to true, right clicking the food will be consumed instantly, then if we want to define the texture or material of our food, we need to put what material or food it is in the Material: section._
+_If necessary, we can apply CustomModelData to place custom textures._
+_Finally we mark the saturation, the hunger and the life that will be regenerated when consumed._
+_And if necessary, commands can be implemented that can be executed when said food is consumed._
+
 
 # **Roadmap**
 Upcoming implementations for this plugin ;)
