@@ -59,7 +59,11 @@ Upcoming implementations for this plugin ;)
 1. > food vending machines
 2. > Modifiable particles when consuming food
 3. > Automatic Resourcepack placement without placing shipping links.
+4. > Full translation of all plugin messages.
 
 # **Official Discord!**
 Through the discord you can make your queries to obtain support, recommendations and suggestions to improve our plugin :)
-Link: discord.com
+# **[Link: discord.com](https://discord.gg/bAetR7FY5G)**
+***
+
+> 
