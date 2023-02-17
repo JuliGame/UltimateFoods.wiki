@@ -13,4 +13,4 @@ uf.get - Allows you to grant food to the user
 uf.help - It will allow you to see the list of available commands
 uf.menu - It will allow you to see the list of categories and meals.
 uf.reload - It will allow you to reload the plugin and its settings
-You can add different permissions to each food from the "**foods.json**" configuration file
+You can add different permissions to each food from the foods.json configuration file
