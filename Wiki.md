@@ -35,25 +35,15 @@ _And we will have to copy and paste the food configuration structure, you can ge
 
   **{**
   **"uniqueID": "FoodID",**
-
   **"displayName": "&cFoodDisplayName",**
-
   **"description": [&3Lore description],**
-
   **"instantEat": false,**
-
   **"foodMaterial": "APPLE",**
-
   **"customModelData": 30203,**
-
   **"saturation": 12.197214972303145,**
-
   **"hunger": 9.81,**
-
   **"health": 0,**
-
   **"commands": []**
-
   **}**
 
 _In this configuration file we will place the ID with which we will later obtain the Item, also the name that it will have in the game (Displayname in case it contains spaces must be separated by "_"), we can also specify the Lore of this food_
