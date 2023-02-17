@@ -31,7 +31,7 @@ We'll create a folder named what we want our category to be called. **(In this c
 
 Within the folder of our category, all the meals that we implement here will be added within that category automatically.
 
-#**How to add a new food to our category and create your crafting:**
+# **How to add a new food to our category and create your crafting:**
 _We must go to the folder of our category, then we must create a file with a_ **.json extension**
 _And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
 
