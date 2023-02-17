@@ -8,9 +8,9 @@ It currently has more than 230 different types of food and consumables.
 ![](https://i.imgur.com/D3UIdzY.png)
 
 # **Permissions**
-Permission for meals:
-uf.get - Allows you to grant food to the user
-uf.help - It will allow you to see the list of available commands
-uf.menu - It will allow you to see the list of categories and meals.
-uf.reload - It will allow you to reload the plugin and its settings
+1. Permission for meals:
+2. uf.get - Allows you to grant food to the user
+3. uf.help - It will allow you to see the list of available commands
+4. uf.menu - It will allow you to see the list of categories and meals.
+5. uf.reload - It will allow you to reload the plugin and its settings
 You can add different permissions to each food from the foods.json configuration file
