@@ -33,18 +33,18 @@ Within the folder of our category, all the meals that we implement here will be 
 _We must go to the folder of our category, then we must create a file with a_ **.json extension**
 _And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
 
- **{**
- **"uniqueID": "FoodID",**
- **"displayName": "&cFoodDisplayName",**
- **"description": [&3Lore description],**
- **"instantEat": false,**
- **"foodMaterial": "APPLE",**
- **"customModelData": 30203,**
- **"saturation": 12.197214972303145,**
- **"hunger": 9.81,**
- **"health": 0,**
- **"commands": []**
- **}**
+` **{**`
+ `**"uniqueID": "FoodID",**`
+ `**"displayName": "&cFoodDisplayName",**`
+ `**"description": [&3Lore description],**`
+ `**"instantEat": false,**`
+ `**"foodMaterial": "APPLE",**`
+ `**"customModelData": 30203,**`
+ `**"saturation": 12.197214972303145,**`
+ `**"hunger": 9.81,**`
+ `**"health": 0,**`
+ `**"commands": []**`
+ `**}**`
 
 _In this configuration file we will place the ID with which we will later obtain the Item, also the name that it will have in the game (Displayname in case it contains spaces must be separated by "_"), we can also specify the Lore of this food_
 _If InstantEat is set to true, right clicking the food will be consumed instantly, then if we want to define the texture or material of our food, we need to put what material or food it is in the Material: section._
