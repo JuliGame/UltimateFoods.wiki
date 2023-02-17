@@ -34,7 +34,6 @@ _We must go to the folder of our category, then we must create a file with a_ **
 _And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
 
   **{**
-
   **"uniqueID": "FoodID",**
 
   **"displayName": "&cFoodDisplayName",**
