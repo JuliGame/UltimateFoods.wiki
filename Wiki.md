@@ -4,6 +4,8 @@
 UltimateFoods is a plugin which will allow you to add, customize and configure custom meals to your liking.
 It currently has more than 230 different types of food and consumables.
 
+![](https://i.imgur.com/vFke8SI.png)
+
 # **Commands**
 ![](https://i.imgur.com/D3UIdzY.png)
 
@@ -56,10 +58,7 @@ _And if necessary, commands can be implemented that can be executed when said fo
 # **Roadmap**
 Upcoming implementations for this plugin ;)
 
-1. > food vending machines
-2. > Modifiable particles when consuming food
-3. > Automatic Resourcepack placement without placing shipping links.
-4. > Full translation of all plugin messages.
+![](https://i.imgur.com/n85tUdt.png)
 
 # **Official Discord!**
 Through the discord you can make your queries to obtain support, recommendations and suggestions to improve our plugin :)
