@@ -62,6 +62,7 @@ Upcoming implementations for this plugin ;)
 
 # **Official Discord!**
 Through the discord you can make your queries to obtain support, recommendations and suggestions to improve our plugin :)
+![](https://i.imgur.com/08VZjKw.png)
 # **[Join Discord](https://discord.gg/bAetR7FY5G)**
 ***
 
