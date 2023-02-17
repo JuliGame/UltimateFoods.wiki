@@ -34,6 +34,7 @@ _We must go to the folder of our category, then we must create a file with a_ **
 _And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
 
   **{**
+
   **"uniqueID": "FoodID",**
   **"displayName": "&cFoodDisplayName",**
   **"description": [&3Lore description],**
@@ -44,6 +45,7 @@ _And we will have to copy and paste the food configuration structure, you can ge
   **"hunger": 9.81,**
   **"health": 0,**
   **"commands": []**
+
   **}**
 
 _In this configuration file we will place the ID with which we will later obtain the Item, also the name that it will have in the game (Displayname in case it contains spaces must be separated by "_"), we can also specify the Lore of this food_
