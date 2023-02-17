@@ -35,13 +35,9 @@ _And we will have to copy and paste the food configuration structure, you can ge
 
   **{**
   **"uniqueID": "FoodID",**
-<br>
   **"displayName": "&cFoodDisplayName",**
-<br>
   **"description": [&3Lore description],**
-<br>
   **"instantEat": false,**
-<br>
   **"foodMaterial": "APPLE",**
   **"customModelData": 30203,**
   **"saturation": 12.197214972303145,**
