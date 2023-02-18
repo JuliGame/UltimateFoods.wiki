@@ -34,30 +34,30 @@ Within the folder of our category, all the meals that we implement here will be 
 _We must go to the folder of our category, then we must create a file with a_ **.json extension**
 _And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
 
-**{**<br>
-  **"uniqueID": "Frappe",**<br>
-  **"displayName": "\u00a7fFrappe",**<br>
-  **"description": [],**<br>
-  **"instantEat": false,**<br>
-  **"foodMaterial": "APPLE",**<br>
-  **"customModelData": 30091,**<br>
-  **"permission": "",**<br>
-  **"price": 0.0,**<br>
-  **"saturation": 1.0936872442685543,**<br>
-  **"hunger": 1.54,**<br>
-  **"health": 0,**<br>
-  **"commands": [],**<br>
-  **"recipe": {**<br>
-    **"shape": [**<br>
-      **"xxx",**<br>
-      **"xxx",**<br>
-      **"xxx"**<br>
-    **],**<br>
-    **"materials": {**<br>
-      **"x": "AIR"**<br>
-    **}**<br>
-  **}**<br>
-**}**<br>
+`{`<br>
+`  "uniqueID": "Frappe",`<br>
+`  "displayName": "\u00a7fFrappe",`<br>
+`  "description": [],`<br>
+`  "instantEat": false,`<br>
+`  "foodMaterial": "APPLE",`<br>
+`  "customModelData": 30091,`<br>
+`  "permission": "",`<br>
+`  "price": 0.0,`<br>
+`  "saturation": 1.0936872442685543,`<br>
+`  "hunger": 1.54,`<br>
+`  "health": 0,`<br>
+`  "commands": [],`<br>
+`  "recipe": {`<br>
+`    "shape": [`<br>
+`      "xxx",`<br>
+`      "xxx",`<br>
+`      "xxx"`<br>
+`    ],`<br>
+`    "materials": {`<br>
+`      "x": "AIR"`<br>
+`    }`<br>
+`  }`<br>
+`}`<br>
 
 _In this configuration file we will place the ID with which we will later obtain the Item, also the name that it will have in the game (Displayname in case it contains spaces must be separated by "_"), we can also specify the Lore of this food_
 _If InstantEat is set to true, right clicking the food will be consumed instantly, then if we want to define the texture or material of our food, we need to put what material or food it is in the Material: section._
