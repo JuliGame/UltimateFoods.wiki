@@ -1,31 +1,25 @@
 # **UltimateFoods - Wiki**
-
-# **Description**
-UltimateFoods is a plugin which will allow you to add, customize and configure custom meals to your liking.
-It currently has more than 230 different types of food and consumables.
-
 ![](https://i.imgur.com/vFke8SI.png)
 
 # **Commands**
 ![](https://i.imgur.com/D3UIdzY.png)
 
 # **Permissions**
-1. Permission for meals:
-2. uf.get - Allows you to grant food to the user
-3. uf.menu - It will allow you to see the list of categories and meals.
-4. uf.reload - It will allow you to reload the plugin and its settings
-5. You can add different permissions to each food from the food.json configuration file
+1. **uf.get** - Allows you to grant food to the user
+2. **uf.menu** - It will allow you to see the list of categories and meals.
+3. **uf.reload** - It will allow you to reload the plugin and its settings
+You can add different permissions to each food from the food.json configuration file
 
 # **Resourcepack**
 You can download the Resourcepack via the Link in the **config.json** File within the plugin settings.
 
-# **Editing the resource pack**
-_In case of adding new textures for food within the plugin, you must download the Resourcepack that the plugin provides by default. (This can be found in the plugin configuration file)._
-_Then we must download it and add our new Textures as CustomModelData._
-_Once the textures are added, you can implement them as follows:_
+## **Editing the resource pack**
+_UltimatedFoods uses custom model data and materials, so you can create as many foods as you want in your resourcepack, I cant explain how to edit resourcepacks in this wiki because that a lot of information, but there are loots of tutorials out there.
+
+# **Default foods**
+The default foods will be downloaded automatically with your .jar in spigot.
 
 # **Create new foods and categories**
-
 ### Creating new categories.
 To create a new categorie just create a new folder in "categories" ex "categories/sweets_2"
 
@@ -60,14 +54,18 @@ _And we will have to copy and paste the food configuration structure, you can ge
 `  }`<br>
 `}`<br>
 
-## How to configure a food:
+# How to configure a food:
 **uniqueID** Is the id of the food, it must be unique and that the id that we will use in /uf get <uniqueID>
+Ex: CheeseBurger
 
-**displayName** Is the name that people will see when they craft this food. Ex "&eCheeseBurger"
+**displayName** Is the name that people will see when they craft this food. 
+Ex: "&eCheeseBurger"
 
-**description** Lore of the item. Ex: ["Lore line 1", "lore line 2"]
+**description** Lore of the item. 
+Ex: ["Lore line 1", "lore line 2"]
 
 **instantEat** set this to true if you want people to be able to eat food instantly on right click.
+Ex: true
 
 **foodMaterial** spigot material that this food will use, really helpful for resourcepacks and custom models. List of materials: https://helpch.at/docs/1.12.2/org/bukkit/Material.html
 Ex: CARROT
@@ -78,6 +76,7 @@ Ex of base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY
 Base64 head list: https://minecraft-heads.com/custom-heads
 
 **customModelData** resourcepack custom model data of item. https://minecraft.fandom.com/wiki/Tutorials/Models
+Ex: 30006
 
 **permission** if player should have a permission to eat this food.
 Ex: uf.cheeseburger
