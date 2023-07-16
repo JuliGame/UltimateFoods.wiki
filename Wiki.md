@@ -116,6 +116,9 @@ Example:
 Note that this craft will give you 3 as resoult, also "BREAD" and "COOKED_BEEF" are vanilla items, but "bacon" and "Cheese" are custom food of this plugin (the come in the default config). To use a custom food you must place its id and it case sensitive.
 
 Tips: To see a recipe you must do "uf reload" to load it, and then use "uf menu" and go to your food and right click it. If it does not work you did something wrong.
+![Screenshot_2023-07-16_18-38-19](https://github.com/JuliGame/UltimateFoods/assets/60196802/542e57c0-96c1-4844-baf6-3c44e8be7769)
+
+
 
 If your food is not loading you made something wrong, as the config is a json, you can check if your format is correct in https://jsonlint.com/ if its correct and it does not load anyways contact me in the support discord.
 
