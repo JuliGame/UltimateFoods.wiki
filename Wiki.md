@@ -30,7 +30,7 @@ _Once the textures are added, you can implement them as follows:_
 To create a new categorie just create a new folder in "categories" ex "categories/sweets_2"
 
 ### Creating new foods
-_We must go to the folder of our category, then we must create (or copy an already existing config) and name it: "Food_foodname.json" ex: Food_CheeseBurger.json
+We must go to the folder of our category, then we must create (or copy an already existing config) and name it: "Food_foodname.json" ex: Food_CheeseBurger.json
 
 _And we will have to copy and paste the food configuration structure, you can get it by copying it from existing food from other categories or you can **copy the following code:**_
 
