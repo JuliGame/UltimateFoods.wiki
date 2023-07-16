@@ -55,46 +55,46 @@ _And we will have to copy and paste the food configuration structure, you can ge
 `}`<br>
 
 # How to configure a food:
-**uniqueID** Is the id of the food, it must be unique and that the id that we will use in /uf get <uniqueID>
+**uniqueID** Is the id of the food, it must be unique and that the id that we will use in /uf get <uniqueID><br>
 Ex: CheeseBurger
 
-**displayName** Is the name that people will see when they craft this food. 
+**displayName** Is the name that people will see when they craft this food. <br>
 Ex: "&eCheeseBurger"
 
-**description** Lore of the item. 
+**description** Lore of the item. <br>
 Ex: ["Lore line 1", "lore line 2"]
 
-**instantEat** set this to true if you want people to be able to eat food instantly on right click.
+**instantEat** set this to true if you want people to be able to eat food instantly on right click.<br>
 Ex: true
 
-**foodMaterial** spigot material that this food will use, really helpful for resourcepacks and custom models. List of materials: https://helpch.at/docs/1.12.2/org/bukkit/Material.html
+**foodMaterial** spigot material that this food will use, really helpful for resourcepacks and custom models. List of materials: https://helpch.at/docs/1.12.2/org/bukkit/Material.html<br>
 Ex: CARROT
 
-**headTexture** if "foodMaterial" is set to PLAYER_HEAD it will use "headTexture" for the texture, here you can user player names or a "base64" string. 
-Ex of player name: xXJuliGameXx
+**headTexture** if "foodMaterial" is set to PLAYER_HEAD it will use "headTexture" for the texture, here you can user player names or a "base64" string. <br>
+Ex of player name: xXJuliGameXx<br>
 Ex of base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDYxZTc4ZmE1OTQyNzRiNGZmOTRhNjdlZTM5OTEzZmNlZGIxYzNhOGQ1ZjI2YzNlZGMzM2ZlZDQwMzI3MTA4MiJ9fX0="
 Base64 head list: https://minecraft-heads.com/custom-heads
 
-**customModelData** resourcepack custom model data of item. https://minecraft.fandom.com/wiki/Tutorials/Models
+**customModelData** resourcepack custom model data of item. https://minecraft.fandom.com/wiki/Tutorials/Models<br>
 Ex: 30006
 
-**permission** if player should have a permission to eat this food.
+**permission** if player should have a permission to eat this food.<br>
 Ex: uf.cheeseburger
 
-**price** monetary value that this food has.
+**price** monetary value that this food has.<br>
 Ex: 50
 
-Saturation and food is not the same. Food is visible, saturation cant be seen. List: https://www.thegamer.com/minecraft-every-food-item-hunger-saturation/
-**saturation** ammount of "saturation" that this meal give you.
+Saturation and food is not the same. Food is visible, saturation cant be seen. List: https://www.thegamer.com/minecraft-every-food-item-hunger-saturation/<br>
+**saturation** ammount of "saturation" that this meal give you.<br>
 Ex: 2.5
 
-**hunger** ammount of "food" that this meal give you.
+**hunger** ammount of "food" that this meal give you.<br>
 Ex: 2.5
 
-**health** ammount of health that this food gives you.
+**health** ammount of health that this food gives you.<br>
 Ex: 3
 
-**commands** List of commands that will be executed when a player eats this food.
+**commands** List of commands that will be executed when a player eats this food.<br>
 Ex: ["tp %player% 100 50 100", "playsound minecraft:entity.experience_orb.pickup ambient %player%"]
 
 **recipe** recipe of the food. 
