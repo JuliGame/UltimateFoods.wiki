@@ -1,0 +1,2 @@
+If you want to use foods from UF in another plugin, its possible if that plugin uses [ItemsBrige](https://www.spigotmc.org/resources/itembridge-save-items-and-use-them-wherever-you-want-including-other-plugins-best-w-customitems.77080/).
+The namespace of UF is "ultimatefoods" and "uf".
