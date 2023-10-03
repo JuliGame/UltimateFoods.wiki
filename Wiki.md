@@ -8,7 +8,7 @@
 1. **uf.get** - Allows you to grant food to the user
 2. **uf.menu** - It will allow you to see the list of categories and meals.
 3. **uf.reload** - It will allow you to reload the plugin and its settings
-4. **uf.menu.admin** - Allow you to edita/create recipes in game.
+4. **uf.edit - Allow you to edit/create foods and recipes in game.
 You can add different permissions to each food from the food.json configuration file
 
 # **Resourcepack**
